@@ -1,4 +1,3 @@
-
 package com.limmon.websocks.config;
 
 import com.limmon.websocks.entity.User;
@@ -15,10 +14,10 @@ public class SeedConfig {
     public CommandLineRunner seedDatabase(UserRepository userRepository, PasswordEncoder passwordEncoder) {
         return args -> {
             if (userRepository.count() == 0) {
-                userRepository.save(new User("alice", passwordEncoder.encode("password")));
-                userRepository.save(new User("bob", passwordEncoder.encode("password")));
-                userRepository.save(new User("charlie", passwordEncoder.encode("password")));
-                System.out.println("Seeded database with test users: alice, bob, charlie (password: 'password')");
+                userRepository.save(new User("mon", passwordEncoder.encode("123456")));
+                userRepository.save(new User("ally", passwordEncoder.encode("asdfgh")));
+                userRepository.save(new User("kofi", passwordEncoder.encode("qwerty")));
+                System.out.println("Seeded database with test users: mon, ally, kofi (password: '123456', 'asdfgh', 'qwerty')");
             }
         };
     }
