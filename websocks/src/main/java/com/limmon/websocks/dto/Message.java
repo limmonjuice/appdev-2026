@@ -15,8 +15,6 @@ public class Message {
     private String replyToContent;// reply-to: quoted text
     private String emoji; // reaction emoji
     private Long fileSize; // file size in bytes
-    private String roomId; // room/channel ID
-    private String recipient; // DM recipient username
 
     public Message() {
     }
@@ -124,21 +122,5 @@ public class Message {
 
     public void setFileSize(Long fileSize) {
         this.fileSize = fileSize;
-    }
-
-    public String getRoomId() {
-        return roomId;
-    }
-
-    public void setRoomId(String roomId) {
-        this.roomId = roomId;
-    }
-
-    public String getRecipient() {
-        return recipient;
-    }
-
-    public void setRecipient(String recipient) {
-        this.recipient = recipient;
     }
 }

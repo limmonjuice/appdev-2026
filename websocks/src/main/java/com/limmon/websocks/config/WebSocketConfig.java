@@ -12,15 +12,8 @@ public class WebSocketConfig implements WebSocketMessageBrokerConfigurer {
 
     @Override
     public void configureMessageBroker(MessageBrokerRegistry registry) {
-        // Enable both general /topic (for room broadcasts) and /queue (for direct
-        // messaging)
-        registry.enableSimpleBroker("/topic", "/queue");
-
-        // Prefix for messages BOUND FOR @MessageMapping controllers
+        registry.enableSimpleBroker("/topic");
         registry.setApplicationDestinationPrefixes("/app");
-
-        // Prefix used when clients subscribe to user-specific queues
-        registry.setUserDestinationPrefix("/user");
     }
 
     @Override
